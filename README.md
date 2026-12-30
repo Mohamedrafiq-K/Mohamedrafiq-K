@@ -45,7 +45,7 @@ My project work focuses on building AI systems, evaluating their performance, an
 
 ## Education & training
 
-- **Applied Artificial Intelligence and Machine Learning Essentials (Tamil)** — Vishlesan i-HUB IIT Patna (May–October 2026). Provisional CGPA: 8.99/10; final evaluation: 98%; attendance: 100%. Final certificate pending.
+- **Applied Artificial Intelligence and Machine Learning Essentials (Tamil)** — Vishlesan i-HUB IIT Patna (May–October 2026). Provisional weighted programme score: 8.99/10; final examination: 98%; attendance: 100%. Final certificate pending.
 - **B.Sc. Anaesthesia Technology (Allied Health)** — Vinayaka Mission's Research Foundation (2019–2024)
 
 **Open to AI/ML and Generative AI engineering opportunities.**  
