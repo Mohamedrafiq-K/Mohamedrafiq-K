@@ -2,7 +2,7 @@
 
 **AI/ML Engineering · Generative AI & Agentic AI**
 
-I am a healthcare professional transitioning into AI/ML engineering, with over two years of experience in medical coding and clinical documentation, and certified training in Applied AI and Machine Learning.
+My focus is AI/ML engineering, with hands-on project experience in Generative AI, Agentic AI, machine learning, RAG, LLM fine-tuning and end-to-end AI evaluation. Over two years of professional experience in healthcare have strengthened my transferable skills in data quality, analytical reasoning, compliance and problem-solving.
 
 My project work focuses on building AI systems, evaluating their performance, and making their behavior reproducible, observable and safer. I'm interested in opportunities as an **AI/ML Engineer** or **Generative AI Engineer**.
 
@@ -45,8 +45,9 @@ My project work focuses on building AI systems, evaluating their performance, an
 
 ## Education & training
 
-- **Applied Artificial Intelligence and Machine Learning** — Vishleshan i-Hub, IIT Patna (2026)
+- **Applied Artificial Intelligence and Machine Learning Essentials (Tamil)** — Vishlesan i-HUB IIT Patna (May–October 2026). Provisional CGPA: 8.99/10; final evaluation: 98%; attendance: 100%. Final certificate pending.
 - **B.Sc. Anaesthesia Technology (Allied Health)** — Vinayaka Mission's Research Foundation (2019–2024)
 
 **Open to AI/ML and Generative AI engineering opportunities.**  
-Based in Tamil Nadu, India.
+Based in Tamil Nadu, India.  
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mohamedrafiq-k/).
