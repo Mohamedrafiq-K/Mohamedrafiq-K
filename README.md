@@ -6,7 +6,7 @@ My focus is AI/ML engineering, with hands-on project experience in Generative AI
 
 My project work focuses on building AI systems, evaluating their performance, and making their behavior reproducible, observable and safer. I'm interested in opportunities as an **AI/ML Engineer** or **Generative AI Engineer**.
 
-**[Explore my live portfolio](https://mohamedrafiq-k-portfolio.web.app/)**
+**[Explore my live portfolio](https://mohamedrafiq-k.web.app/)**
 
 ## Featured projects
 
