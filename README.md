@@ -6,6 +6,8 @@ My focus is AI/ML engineering, with hands-on project experience in Generative AI
 
 My project work focuses on building AI systems, evaluating their performance, and making their behavior reproducible, observable and safer. I'm interested in opportunities as an **AI/ML Engineer** or **Generative AI Engineer**.
 
+**[Explore my live portfolio](https://mohamedrafiq-k-portfolio.web.app/)**
+
 ## Featured projects
 
 ### Generative AI & AI Engineering
@@ -45,7 +47,7 @@ My project work focuses on building AI systems, evaluating their performance, an
 
 ## Education & training
 
-- **Applied Artificial Intelligence and Machine Learning Essentials (Tamil)** — Vishlesan i-HUB IIT Patna (May–October 2026). Provisional weighted programme score: 8.99/10; final examination: 98%; attendance: 100%. Final certificate pending.
+- **Applied Artificial Intelligence and Machine Learning Essentials (Tamil)** — Vishlesan i-Hub, IIT Patna × Masai School (May–October 2026). Provisional weighted programme score: 8.99/10; final examination: 98%; attendance: 100%. Final certificate pending.
 - **B.Sc. Anaesthesia Technology (Allied Health)** — Vinayaka Mission's Research Foundation (2019–2024)
 
 **Open to AI/ML and Generative AI engineering opportunities.**  
